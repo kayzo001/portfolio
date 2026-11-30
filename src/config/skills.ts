@@ -1,0 +1,97 @@
+import type { SkillCategory } from "@/types/portfolio";
+
+/** Skill categories from the CV and the project repositories. Categories with no skills are hidden. */
+export const skillCategories: SkillCategory[] = [
+  {
+    id: "languages",
+    title: "Programming Languages",
+    description: "Languages I build models and tools with.",
+    icon: "Code2",
+    skills: [{ name: "Python" }, { name: "TypeScript" }, { name: "SQL" }],
+  },
+  {
+    id: "ai",
+    title: "Artificial Intelligence",
+    description: "LLM systems and visual understanding.",
+    icon: "Brain",
+    skills: [
+      { name: "LLMs & RAG", note: "hybrid search, citations, refusal" },
+      { name: "Ollama", note: "local LLMs" },
+      { name: "Embeddings & reranking", note: "bge, cross-encoders" },
+      { name: "ChromaDB" },
+      { name: "Computer Vision & 3D Vision", note: "SfM, Gaussian Splatting" },
+      { name: "COLMAP" },
+      { name: "Nerfstudio" },
+    ],
+  },
+  {
+    id: "ml",
+    title: "Machine Learning",
+    description: "Predictive modelling from data to evaluation.",
+    icon: "Sigma",
+    skills: [
+      { name: "scikit-learn" },
+      { name: "XGBoost" },
+      { name: "Ensemble learning", note: "voting, stacking" },
+      { name: "Hyperparameter tuning" },
+      { name: "Evaluation", note: "CV, Recall@k, MRR" },
+    ],
+  },
+  {
+    id: "dl",
+    title: "Deep Learning",
+    description: "Neural networks and their training.",
+    icon: "Network",
+    skills: [{ name: "Deep Learning" }, { name: "Transformer embeddings" }, { name: "3D Gaussian Splatting" }],
+  },
+  {
+    id: "data",
+    title: "Data Science",
+    description: "Exploring, analysing and explaining data.",
+    icon: "ChartLine",
+    skills: [{ name: "Pandas" }, { name: "NumPy" }, { name: "Matplotlib / Seaborn" }, { name: "Open3D" }, { name: "Jupyter" }],
+  },
+  {
+    id: "db",
+    title: "Databases",
+    description: "Storing and querying data.",
+    icon: "Database",
+    skills: [{ name: "SQLite" }, { name: "ChromaDB", note: "vector store" }],
+  },
+  {
+    id: "tools",
+    title: "Development Tools",
+    description: "Everyday tooling.",
+    icon: "Wrench",
+    skills: [{ name: "Git & GitHub" }, { name: "GitHub Actions CI" }, { name: "pytest" }, { name: "ruff" }, { name: "uv" }],
+  },
+  {
+    id: "software",
+    title: "Software Development",
+    description: "Building the software around the model.",
+    icon: "Boxes",
+    skills: [{ name: "FastAPI" }, { name: "Flask" }, { name: "React" }, { name: "Three.js" }, { name: "REST & streaming APIs" }],
+  },
+  {
+    id: "deploy",
+    title: "Model Deployment",
+    description: "Getting models out of notebooks and into apps.",
+    icon: "Rocket",
+    skills: [{ name: "Docker / Compose" }, { name: "Model serving in web apps", note: "Flask, FastAPI" }, { name: "Google Colab GPU training" }],
+  },
+  {
+    id: "soft",
+    title: "Soft Skills",
+    description: "How I work with people and problems.",
+    icon: "Users",
+    skills: [
+      { name: "Teamwork" },
+      { name: "Communication" },
+      { name: "Problem-solving" },
+      { name: "Autonomy" },
+      { name: "Adaptability" },
+      { name: "Time management" },
+      { name: "Curiosity" },
+    ],
+  },
+];
