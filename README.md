@@ -1,6 +1,6 @@
 # Behind the Door — Alae Bajoudi's AI/ML portfolio
 
-**Live:** see the repository website link
+**Live:** https://alae-bajoudi-portfolio.vercel.app
 
 An immersive, scroll-driven portfolio. Visitors stand in front of a closed door, scroll to open it, walk into a
 low-poly developer room, approach the computer and **enter the monitor**, which becomes **ALAE OS**: an
